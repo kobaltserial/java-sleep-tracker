@@ -2,7 +2,7 @@ package ru.yandex.practicum.sleeptracker;
 
 import java.util.List;
 
-public class BadSleepCountAnalyzer implements Analyzer<Long>{
+public class BadSleepCountAnalyzer implements Analyzer<Long> {
 
     @Override
     public SleepAnalysisResult<Long> analyze(List<SleepingSession> list) {
