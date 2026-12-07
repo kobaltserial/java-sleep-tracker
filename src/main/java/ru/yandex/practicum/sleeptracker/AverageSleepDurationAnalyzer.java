@@ -3,7 +3,7 @@ package ru.yandex.practicum.sleeptracker;
 import java.time.Duration;
 import java.util.List;
 
-public class AverageSleepDurationAnalyzer implements Analyzer<Double>{
+public class AverageSleepDurationAnalyzer implements Analyzer<Double> {
 
     @Override
     public SleepAnalysisResult<Double> analyze(List<SleepingSession> list) {
