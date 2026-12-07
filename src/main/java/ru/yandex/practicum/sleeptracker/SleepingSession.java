@@ -20,5 +20,7 @@ public class SleepingSession {
     public LocalDateTime getSleepEnd() {
         return sleepEnd;
     }
-    public SleepQuality getSleepQuality() { return sleepQuality; }
+    public SleepQuality getSleepQuality() {
+        return sleepQuality;
+    }
 }
