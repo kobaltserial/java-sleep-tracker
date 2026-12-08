@@ -1,4 +1,4 @@
-package ru.yandex.practicum.sleeptracker;
+package ru.yandex.practicum.sleeptracker.analyzer;
 
 public class SleepAnalysisResult<T> {
     private final String description;
@@ -15,5 +15,10 @@ public class SleepAnalysisResult<T> {
 
     public T getValue() {
         return value;
+    }
+
+    @Override
+    public String toString() {
+        return description + value;
     }
 }

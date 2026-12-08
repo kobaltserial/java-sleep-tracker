@@ -2,6 +2,9 @@
 package ru.yandex.practicum.sleeptracker;
 
 import org.junit.jupiter.api.Test;
+import ru.yandex.practicum.sleeptracker.analyzer.Chronotype;
+import ru.yandex.practicum.sleeptracker.analyzer.ChronotypeAnalyzer;
+import ru.yandex.practicum.sleeptracker.analyzer.SleepAnalysisResult;
 
 import java.util.List;
 

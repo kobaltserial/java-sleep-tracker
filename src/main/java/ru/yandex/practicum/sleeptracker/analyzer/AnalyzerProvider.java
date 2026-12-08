@@ -1,5 +1,5 @@
 
-package ru.yandex.practicum.sleeptracker;
+package ru.yandex.practicum.sleeptracker.analyzer;
 
 import java.util.List;
 
